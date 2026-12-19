@@ -1,0 +1,45 @@
+{
+  "herkeseAcik": false,
+  "ucretsiz": {
+    "tema": ["safak", "gece"],
+    "widget": [],
+    "stil": ["klasik"],
+    "renk": ["lavanta", "gece"],
+    "foto": [
+      "sultanahmet-alacakaranlik",
+      "ortakoy-sabah",
+      "seyh-zayed-yansima",
+      "cami-ici-isik",
+      "fenerler",
+      "sisli-tepeler-safak",
+      "lale-tarlasi",
+      "sakin-deniz"
+    ],
+    "yerlesim": ["merkez"],
+    "ses": ["kalimba", "ahsap"],
+    "kilitFoto": false
+  },
+  "paketler": {
+    "goster": ["omurboyu", "yillik"],
+    "secili": "omurboyu",
+    "urunler": {
+      "haftalik": "premium_haftalik",
+      "aylik": "premium_aylik",
+      "yillik": "premium_yillik",
+      "omurboyu": "premium_omurboyu"
+    }
+  },
+  "kampanya": {
+    "acik": false,
+    "baslangic": "2027-02-08",
+    "bitis": "2027-03-08",
+    "baslik": { "tr": "Ramazan’a özel indirim", "en": "Ramadan offer" },
+    "metin": { "tr": "Hayırlı Ramazanlar", "en": "Ramadan Mubarak" },
+    "urunler": {
+      "yillik": "premium_yillik_ramazan",
+      "omurboyu": "premium_omurboyu_ramazan"
+    }
+  },
+  "ios": {},
+  "android": {}
+}
